@@ -1,0 +1,4 @@
+<resources>
+    <style name="Base.Theme.AlbumDeMusica" parent="Theme.Material3.DayNight.NoActionBar" />
+    <style name="Theme.AlbumDeMusica" parent="Base.Theme.AlbumDeMusica" />
+</resources>
